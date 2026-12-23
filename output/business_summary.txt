@@ -1,0 +1,17 @@
+
+=====================================
+       E-COMMERCE BUSINESS REPORT
+=====================================
+
+Total Revenue          : Rs.296200
+Total Orders           : 10
+Average Order Revenue  : Rs.29620.0
+
+Best Selling Product   : Headphones
+Highest Revenue Product: Laptop
+Top Customer           : Arun
+Top Category           : Electronics
+
+=====================================
+             END OF REPORT
+=====================================

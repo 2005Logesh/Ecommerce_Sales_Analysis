@@ -1,0 +1,11 @@
+order_id,customer,product,category,quantity,price,date
+101,Arun,Laptop,Electronics,2,50000,2026-01-05
+102,Bala,Mobile,Electronics,1,20000,2026-01-08
+103,Ravi,Headphones,Accessories,3,2000,2026-01-12
+104,Kumar,Laptop,Electronics,1,50000,2026-02-03
+105,Siva,Keyboard,Accessories,2,1500,2026-02-10
+106,Arun,Mobile,Electronics,2,20000,2026-02-15
+107,Bala,Mouse,Accessories,4,800,2026-03-02
+108,Ravi,Laptop,Electronics,1,50000,2026-03-10
+109,Kumar,Headphones,Accessories,2,2000,2026-03-15
+110,Siva,Mobile,Electronics,1,20000,2026-03-20
